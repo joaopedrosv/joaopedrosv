@@ -21,11 +21,11 @@
 
 ## 👨🏻‍💻 Sobre mim
 
-Sou **João Pedro Sampaio**, desenvolvedor focado em **automação e dados**, baseado em **São Paulo, Brasil**. Construo bots, painéis e integrações que resolvem problemas reais de operação.
+Sou **João Pedro Sampaio**, desenvolvedor focado em **automação e dados**, baseado em **São Paulo, Brasil**. Construo bots, painéis e integrações em projetos pessoais e de estudo.
 
-- 🤖 Bots **RPA em Python** rodando a operação: rastreio, backlog, pickup, alertas
-- 📊 **Painéis operacionais** em tempo real para líderes tomarem decisão rápido
-- 💬 **Chatbots** integrados ao dia a dia da equipe
+- 🤖 Estudos de **automação em Python**
+- 📊 **Painéis web** e visualização de dados
+- 💬 Estudos de **chatbots**
 - ⚙️ Construindo com **Python, JavaScript, HTML/CSS, Java e Google Apps Script**
 - 🎯 Objetivo: entregar sistemas **simples, confiáveis e fáceis de manter**
 
@@ -45,10 +45,10 @@ Sou **João Pedro Sampaio**, desenvolvedor focado em **automação e dados**, ba
 
 | Área | Aplicações práticas |
 |:--|:--|
-| 🤖 **RPA & Bots** | Bots em Python + Selenium que consultam sistemas e geram alertas sozinhos |
-| 📊 **Painéis** | Dashboards web em tempo real (Apps Script, HTML, JS) para a operação |
-| 💬 **Chatbots** | Bots de chat que respondem consultas e enviam reports automáticos |
-| 📑 **Planilhas** | Automação de planilhas, integrações e KPIs operacionais |
+| 🤖 **RPA & Bots** | Estudos de automação com Python + Selenium |
+| 📊 **Painéis** | Dashboards web (Apps Script, HTML, JS) |
+| 💬 **Chatbots** | Estudos de bots de chat |
+| 📑 **Planilhas** | Automação de planilhas |
 | 🌐 **Web** | Sites e aplicações publicados na Vercel |
 
 ---
